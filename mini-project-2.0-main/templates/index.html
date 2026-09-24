@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Virtual Try-On</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-panel">
+      <div>
+        <h1>AI Virtual Try-On</h1>
+        <p>Live webcam fitting with instant clothing overlays.</p>
+      </div>
+      <button id="captureBtn" class="primary-btn">Capture Look</button>
+    </header>
+
+    <main class="layout-grid">
+      <section class="video-panel">
+        <div class="video-frame">
+          <videoid="webcam" autoplay playsinline muted></video>
+          <canvas id="processingCanvas"></canvas>
+          <img id="outputFrame" alt="Processed live preview" />
+        </div>
+        <div class="hint-panel">
+          <p>Choose an outfit and the system will fit it to your shoulders in real time.</p>
+        </div>
+      </section>
+
+      <section class="control-panel">
+        <div class="selector-card">
+          <h2>Cloth Selection</h2>
+          <div id="clothButtons" class="button-grid"></div>
+        </div>
+        <div class="gallery-card">
+          <h2>Saved Gallery</h2>
+          <div id="gallery" class="gallery-grid"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
